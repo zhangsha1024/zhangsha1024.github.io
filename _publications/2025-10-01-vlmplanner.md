@@ -1,0 +1,13 @@
+---
+title: "VLMPlanner: Integrating Visual Language Models with Motion Planning"
+collection: publications
+category: conferences
+permalink: /publication/2025-10-01-vlmplanner
+excerpt: "Integrating visual language models with motion planning."
+date: 2025-10-01
+order: 6
+venue: "ACM International Conference on Multimedia"
+citation: "Zhipeng Tang, <strong>Sha Zhang</strong> (corresponding author), Jiajun Deng, Chenjie Wang, Guoliang You, Yuting Huang, Xinrui Lin, and Yanyong Zhang. (2025). &quot;VLMPlanner: Integrating Visual Language Models with Motion Planning.&quot; <i>ACM International Conference on Multimedia</i>."
+---
+
+Integrating visual language models with motion planning.

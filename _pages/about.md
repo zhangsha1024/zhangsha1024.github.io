@@ -1,29 +1,43 @@
 ---
 permalink: /
-title: "Sha Zhang"
+title: "Home"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a researcher at the Shanghai AI Laboratory, where I collaborate with a team on advanced AI research. Concurrently, I am a Ph.D. student at University of Science and Technology of China, working under the guidance of Yanyong Zhang on AI topics. I previously earned my B.E. degree from University of Science and Technology of China.
+I am a postdoctoral researcher at [MMLab, The Chinese University of Hong Kong](https://mmlab.ie.cuhk.edu.hk/), working with Prof. [Wanli Ouyang](https://wlouyang.github.io/). My research focuses on embodied AI, 3D scene intelligence, multimodal foundation models, and AI for Science.
+I previously completed my Ph.D. at the University of Science and Technology of China under Prof. [Yanyong Zhang](https://scholar.google.com/citations?user=qfbPQ1YAAAAJ&hl=en), and I also spent time working with [Tong He](https://tonghe90.github.io/) and Prof. [Wanli Ouyang](https://wlouyang.github.io/) at Shanghai AI Laboratory.
 
-My research interests focus on building a capable super-intelligent system that can solve real-world perception, reasoning, understanding, and action problems. Given the difficulty of this goal, my current research primarily addresses the spatial intelligence: Enabling a general intelligence system to fully understand and interacte with the 3D world. I am still in the early stages of this long-term pursuit. 
+I develop perception, reasoning, planning, and evaluation methods for intelligent agents operating in complex scientific and physical environments, with an emphasis on transparent-object perception, long-horizon manipulation, and multi-agent coordination. 
 
+You can reach me at [zhangsha2048@gmail.com](mailto:zhangsha2048@gmail.com).
 
-News
-======
+[Google Scholar](https://scholar.google.com/citations?user=AmD8wZ0AAAAJ&hl=zh-CN)
 
+## News
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+- **2026**: Trans2Occ, LabUtopia, LabBuilder, and several scientific embodied AI projects appeared across arXiv, NeurIPS, and ICML venues.
+- **2025**: Joined The Chinese University of Hong Kong as a postdoctoral researcher.
+- **2024**: Presented Agent3D-Zero at ECCV and published HVDistill in IJCV.
 
+## Research Topics
 
-Service and leadership
-======
-* Conference Reviewer: ACM Multimedia (ACM MM), IEEE International Conference on Intelligent Robots and Systems (IROS), China MM 
-* Journal Reviewer: IEEE Robotics and Automation Letters (RA-L)
+- **Scientific embodied intelligence**: simulation, evaluation, perception, manipulation, and recovery for long-horizon laboratory procedures.
+- **Transparent-object perception and manipulation**: 3D occupancy estimation, grasping, and collision-aware interaction for challenging lab objects.
+- **3D multimodal reasoning and planning**: connecting vision-language models with spatial grounding, affordance reasoning, and robot motion planning.
+- **3D representation learning**: unsupervised hybrid-view distillation and universal pre-training for point clouds, scene understanding, and autonomous driving.
+
+## Publications
+
+{% assign ordered_publications = site.publications | sort: "order" %}
+<ul>{% for post in ordered_publications %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
+## Service and leadership
+
+- Organizer, [Workshop on Scientific Multimodal Agents](https://waica2026.worldaic.com.cn/authors/workshop-multimodal-agents-science.html), World Artificial Intelligence Conference (WAIC) 2026.
+- Conference reviewer for CVPR, ECCV, ACM Multimedia (ACM MM), IROS, and ICRA.
+- Journal reviewer for IEEE Robotics and Automation Letters (RA-L), Neurocomputing, IEEE Transactions on Intelligent Transportation Systems (T-ITS), and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).

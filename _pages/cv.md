@@ -3,62 +3,47 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+published: false
 redirect_from:
   - /resume
 ---
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Research Profile
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+I am a postdoctoral researcher in embodied AI, 3D scene intelligence, multimodal foundation models, and AI for Science. My work develops perception, reasoning, planning, and evaluation methods for intelligent agents operating in complex scientific and physical environments, with an emphasis on transparent-object perception, long-horizon manipulation, and multi-agent coordination.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Research Topics
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- Scientific embodied intelligence and AI for laboratory environments.
+- Transparent-object perception, 3D occupancy estimation, and robotic grasping.
+- 3D multimodal grounding, affordance reasoning, and motion planning.
+- Unsupervised 3D representation learning and universal pre-training for point clouds.
+- Multimodal perception for autonomous driving.
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## Academic Experience
+
+- **Aug 2025 - Present**: Postdoctoral Researcher, [MMLab, The Chinese University of Hong Kong](https://mmlab.ie.cuhk.edu.hk/). Advisor: Prof. Wanli Ouyang.
+- **Apr 2025 - Dec 2025**: Visiting Researcher, Shanghai Artificial Intelligence Laboratory. Collaborator: Dr. Dongzhan Zhou.
+- **Aug 2023 - Dec 2024**: Intern Researcher, Shanghai AI Laboratory and University of Science and Technology of China. Advisors: Prof. Wanli Ouyang and Prof. Yanyong Zhang.
+- **Aug 2022 - Aug 2023**: Intern Researcher, Shanghai AI Laboratory and University of Science and Technology of China. Advisors: Prof. Wanli Ouyang and Prof. Yanyong Zhang.
+
+## Education
+
+- **2020 - 2025**: Ph.D., Computer Science and Technology, University of Science and Technology of China. Advisor: Prof. Yanyong Zhang.
+- **2016 - 2020**: B.Eng., Computer Science and Technology, University of Science and Technology of China.
+
+## Publications
+
+{% assign ordered_publications = site.publications | sort: "order" %}
+<ul>{% for post in ordered_publications %}
+  {% include archive-single-cv.html %}
+{% endfor %}</ul>
+
+## Honors and Academic Service
+
+- **2026**: Organizer, [Workshop on Scientific Multimodal Agents](https://waica2026.worldaic.com.cn/authors/workshop-multimodal-agents-science.html), World Artificial Intelligence Conference (WAIC).
+- **2024**: Global Digital Technology Scholarship, University of Science and Technology of China.
+- Conference reviewer: CVPR, ECCV, ACM Multimedia (ACM MM), IROS, and ICRA.
+- Journal reviewer: IEEE Robotics and Automation Letters (RA-L), Neurocomputing, IEEE Transactions on Intelligent Transportation Systems (T-ITS), and IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).

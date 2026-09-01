@@ -18,9 +18,14 @@ You can reach me at [zhangsha2048@gmail.com](mailto:zhangsha2048@gmail.com).
 
 ## News
 
+- **Aug 2026**: [LabDex](https://zhipeng-tang.github.io/LabDex/) is officially released as an open benchmark for scientific dexterous manipulation. [[Paper](https://arxiv.org/pdf/2608.18618)] [[Dataset](https://huggingface.co/datasets/serandt/LabDex)]
 - **2026**: Trans2Occ, LabUtopia, LabBuilder, and several scientific embodied AI projects appeared across arXiv, NeurIPS, and ICML venues.
 - **2025**: Joined The Chinese University of Hong Kong as a postdoctoral researcher.
 - **2024**: Presented Agent3D-Zero at ECCV and published HVDistill in IJCV.
+
+## Featured Project
+
+- **[LabDex](https://zhipeng-tang.github.io/LabDex/)**: an open benchmark for scientific dexterous manipulation, covering real-robot experiments, simulation environments, hierarchical task suites, and an open dataset. Resources: [[Paper](https://arxiv.org/pdf/2608.18618)] [[Dataset](https://huggingface.co/datasets/serandt/LabDex)].
 
 ## Research Topics
 

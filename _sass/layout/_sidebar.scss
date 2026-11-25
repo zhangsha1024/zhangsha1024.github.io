@@ -262,3 +262,23 @@
     }
   }
 }
+
+.author__icon {
+  display: inline-block;
+  width: 1.25em;
+  height: 1em;
+  margin-right: 0.5em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+.author__urls .author__desktop {
+  margin-bottom: 5px;
+  padding: 2px 0;
+
+  > a {
+    display: inline;
+    margin: 0;
+    padding: 0;
+  }
+}

@@ -39,7 +39,7 @@ I am a postdoctoral researcher in embodied AI, 3D scene intelligence, multimodal
 {% include publication-author-note.html %}
 
 {% assign ordered_publications = site.publications | sort: "order" %}
-<ul>{% for post in ordered_publications %}
+<ul class="publication-list">{% for post in ordered_publications %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
 

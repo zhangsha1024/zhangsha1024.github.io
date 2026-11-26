@@ -1,0 +1,33 @@
+{% assign publication_url = post.projecturl | default: post.paperurl | default: post.link %}
+<li class="publication-row" itemscope itemtype="https://schema.org/ScholarlyArticle">
+  {% capture publication_media %}
+    {% if post.thumbnail %}
+      <img src="{{ post.thumbnail | relative_url }}" alt="Overview figure from {{ post.title | escape }}" loading="lazy" decoding="async">
+    {% else %}
+      <span class="publication-row__placeholder">
+        {% include author-icon.html name="scholar" %}
+        <span>{% if post.venue == 'Under review' %}Under review{% else %}Review article{% endif %}</span>
+      </span>
+    {% endif %}
+  {% endcapture %}
+  {% if publication_url %}
+    <a class="publication-row__media" href="{{ publication_url }}" aria-label="{{ post.title | escape }}">{{ publication_media }}</a>
+  {% else %}
+    <div class="publication-row__media">{{ publication_media }}</div>
+  {% endif %}
+  <div class="publication-row__content">
+    <h3 class="archive__item-title" itemprop="headline">
+      {% include publication-title-link.html %}
+    </h3>
+    <p class="publication-row__authors">{{ post.authors_short | default: post.citation }}</p>
+    <p class="publication-row__meta">
+      <span class="publication-row__venue" title="{{ post.venue | escape }}">{% if post.venue contains 'arXiv' %}arXiv{% else %}{{ site.data.publication_venues[post.venue] | default: post.venue }}{% endif %}{% unless post.venue == 'Under review' %} {{ post.date | date: '%Y' }}{% endunless %}</span>
+      {% if post.projecturl or post.paperurl %}
+        <span class="publication-row__links">
+          {% if post.projecturl %}<a href="{{ post.projecturl }}">[{% if post.projecturl contains 'crad.ict.ac.cn' %}Article{% else %}Project{% endif %}]</a>{% endif %}
+          {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+        </span>
+      {% endif %}
+    </p>
+  </div>
+</li>

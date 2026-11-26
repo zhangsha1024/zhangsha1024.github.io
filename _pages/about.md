@@ -24,7 +24,16 @@ You can reach me at [zhangsha2048@gmail.com](mailto:zhangsha2048@gmail.com).
 
 ## Featured Project
 
-- **[LabDex](https://zhipeng-tang.github.io/LabDex/)**: an open benchmark for scientific dexterous manipulation, covering real-robot experiments, simulation environments, hierarchical task suites, and an open dataset. Resources: [[Paper](https://arxiv.org/pdf/2608.18618)] [<a href="https://huggingface.co/datasets/serandt/LabDex" title="All-time downloads on Hugging Face" data-labdex-downloads>Dataset · 35K+ downloads</a>].
+<div class="featured-project">
+  <a class="featured-project__image" href="https://zhipeng-tang.github.io/LabDex/" aria-label="LabDex project website">
+    <img src="{{ '/images/labdex-overview.jpg' | relative_url }}" alt="LabDex overview showing real-world and simulation platforms, the task hierarchy, laboratory assets, teleoperation devices, and dataset scale" width="2539" height="1592" loading="lazy">
+  </a>
+  <div class="featured-project__description">
+    <p class="featured-project__title"><a href="https://zhipeng-tang.github.io/LabDex/">LabDex: A Hierarchical Benchmark for Dexterous Manipulation in Laboratories</a></p>
+    <p>Real-world and simulated laboratory manipulation, from atomic skills to long-horizon workflows.</p>
+    <p><a href="https://arxiv.org/pdf/2608.18618">Paper</a> &middot; <a href="https://huggingface.co/datasets/serandt/LabDex" title="All-time downloads on Hugging Face" data-labdex-downloads>Dataset · 35K+ downloads</a></p>
+  </div>
+</div>
 
 ## Research Topics
 
@@ -38,7 +47,7 @@ You can reach me at [zhangsha2048@gmail.com](mailto:zhangsha2048@gmail.com).
 {% include publication-author-note.html %}
 
 {% assign ordered_publications = site.publications | sort: "order" %}
-<ul>{% for post in ordered_publications %}
+<ul class="publication-list">{% for post in ordered_publications %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
 

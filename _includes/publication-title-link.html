@@ -1,0 +1,6 @@
+{% assign publication_url = post.projecturl | default: post.paperurl | default: post.link %}
+{% if publication_url %}
+  <a href="{{ publication_url }}">{{ title }}</a>
+{% else %}
+  {{ title }}
+{% endif %}

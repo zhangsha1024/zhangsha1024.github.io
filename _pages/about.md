@@ -12,10 +12,9 @@ I completed my Ph.D. at the University of Science and Technology of China under 
 
 I develop perception, reasoning, planning, and evaluation methods for intelligent agents operating in complex scientific and physical environments, with an emphasis on transparent-object perception, long-horizon manipulation, and multi-agent coordination. 
 
-You can reach me at [zhangsha2048@gmail.com](mailto:zhangsha2048@gmail.com).
-
 ## News
 
+- **Dec 2026**: [ThinkAfford](https://arxiv.org/pdf/2608.10981), our work on affordance-centric reasoning for fine-grained 3D grounding in cluttered scenes, has been accepted to **AAAI 2027**.
 - **Oct 2026**: [TrajWAM](https://kevingeng3.github.io/TrajWAM/), our trajectory-guided world action model for efficient dynamic robotic manipulation, is released on arXiv. [[Paper](https://arxiv.org/abs/2610.25763)] [[Code](https://github.com/KevinGeng3/TrajWAM)]
 - **Aug 2026**: [LabDex](https://zhipeng-tang.github.io/LabDex/) is officially released as an open benchmark for scientific dexterous manipulation. [[Paper](https://arxiv.org/pdf/2608.18618)] [<a href="https://huggingface.co/datasets/serandt/LabDex" title="All-time downloads on Hugging Face" data-labdex-downloads>Dataset · 35K+ downloads</a>]
 - **2026**: Trans2Occ, LabUtopia, LabBuilder, and several scientific embodied AI projects appeared across arXiv, NeurIPS, and ICML venues.

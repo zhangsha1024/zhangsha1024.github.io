@@ -22,6 +22,7 @@ Figures retain their original authorship. No generated research figures are used
 - lfp: https://arxiv.org/html/2409.14170v1/architecture.png
 - 3d-pretraining-combined-datasets: https://arxiv.org/html/2504.12709v1/pretrain.png
 - labdex: https://zhipeng-tang.github.io/LabDex/assets/images/overview.png
+- 1step-wam: https://arxiv.org/html/2610.15625v1/onestepwam_method_overview.png
 - autonomous-driving-fusion: User-provided figure of the vehicle sensor platform from the 2020 review.
 
 LabFix has no verified figure asset and uses a neutral academic icon.

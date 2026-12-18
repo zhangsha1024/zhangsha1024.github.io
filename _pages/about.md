@@ -14,6 +14,8 @@ I develop perception, reasoning, planning, and evaluation methods for intelligen
 
 ## News
 
+- **Dec 2026**: One paper has been accepted to **ICLR 2027**.
+- **Dec 2026**: One paper has been accepted by **IEEE Robotics and Automation Letters (RA-L)**.
 - **Dec 2026**: [ThinkAfford](https://arxiv.org/pdf/2608.10981), our work on affordance-centric reasoning for fine-grained 3D grounding in cluttered scenes, has been accepted to **AAAI 2027**.
 - **Oct 2026**: [TrajWAM](https://kevingeng3.github.io/TrajWAM/), our trajectory-guided world action model for efficient dynamic robotic manipulation, is released on arXiv. [[Paper](https://arxiv.org/abs/2610.25763)] [[Code](https://github.com/KevinGeng3/TrajWAM)]
 - **Aug 2026**: [LabDex](https://zhipeng-tang.github.io/LabDex/) is officially released as an open benchmark for scientific dexterous manipulation. [[Paper](https://arxiv.org/pdf/2608.18618)] [<a href="https://huggingface.co/datasets/serandt/LabDex" title="All-time downloads on Hugging Face" data-labdex-downloads>Dataset · 35K+ downloads</a>]
